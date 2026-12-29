@@ -2,18 +2,43 @@
 
 **Student:** DEVANISANTH A
 
-## Work completed
+**Domain** · Emerging Technologies  
+**Organizer** · Qualcomm
 
-- **Day 1:** Practised baseline questions on computing fundamentals and digital safety.
-- **Day 2:** Checked the development environment and reviewed lab safety notes.
-- **Day 3:** Studied hardware, operating systems and file organization.
-- **Day 4:** Practised basic PowerShell commands for directory navigation and file organization.
-- **Day 5:** Organized the project log and Week 1 learning materials.
+## 1. Project Objective
 
-## Learning outcomes
+Explore how computer hardware, operating systems and files work together, then practise safe tool use and directory navigation in PowerShell.
 
-- Revised computing concepts and safe online practices.
-- Learned how to verify development tools and maintain safe lab practices.
-- Learned the roles of CPU, RAM, storage and operating systems, and the difference between absolute and relative paths.
-- Learned to locate directories, list files and move between folders using the command line.
-- Learned to document activities, review progress and identify areas for further practice.
+## 2. Weekly Activity Log
+
+| Day | Activity | Progress |
+| --- | --- | --- |
+| Day 1 | [Computing Fundamentals and Digital Safety](Day1-Baseline-Assessment/) | In Progress |
+| Day 2 | [Digital Safety and Lab Tools](Day2-Environment-Setup/) | In Progress |
+| Day 3 | [System Basics and Lab Tools](Day3-System-Basics/) | In Progress |
+| Day 4 | [Command Line Basics](Day4-Command-Line/) | In Progress |
+| Day 5 | [Project Log](Day5-Project-Log/) | In Progress |
+
+## 3. Tools and Technologies
+
+- Python and Jupyter Notebook
+- Windows PowerShell
+- Git and GitHub
+
+## 4. Baseline Knowledge Areas
+
+The 15 questions cover eight computing topics and seven digital safety topics, including memory, file paths, phishing and backups.
+
+## 5. Practical Activities
+
+- Inspect the Python environment and system architecture.
+- Compare absolute and relative paths.
+- Create a practice directory and navigate back to its parent.
+
+## 6. Learning Outcomes
+
+Explain what happens when a script runs, recognize suspicious sign-in requests and verify the current working directory before running a command.
+
+## 7. Next Week’s Plan
+
+Practise navigating a nested folder structure and revisit hardware and safety topics from the baseline assessment.
