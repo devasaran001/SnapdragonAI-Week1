@@ -1,9 +1,11 @@
 # Day 2 – Digital Safety and Lab Tools
 
 ## Objective
+
 Check the development environment and practise protecting personal information and equipment.
 
-## Topics Covered
+## Tools and Topics
+
 - Trusted downloads
 - Unique passwords and MFA
 - Phishing
@@ -11,20 +13,20 @@ Check the development environment and practise protecting personal information a
 - Equipment safety
 - Python interpreter
 
-## Activities
-1. Read the lab safety notes.
-2. Identify warning signs in an unexpected sign-in request.
-3. Explain how MFA protects an account.
-4. Run `python verify.py` and identify the installed tools.
-5. Review safe equipment handling before leaving the lab.
+## Practical Work
 
-## Practical Exercise
-File: `safety.md`
+- Read the lab safety notes.
+- Identify warning signs in an unexpected sign-in request.
+- Explain how MFA protects an account.
+- Run `python verify.py` and identify the installed tools.
+- Review safe equipment handling before leaving the lab.
 
-File: `verify.py`
+[`safety.md`](safety.md) · [`verify.py`](verify.py)
 
-## Expected Learning Outcome
+## Learning Outcome
+
 Recognize suspicious requests, describe safe lab habits and interpret the environment check.
 
-## Completion Status
+## Status
+
 In Progress
