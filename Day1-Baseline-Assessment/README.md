@@ -1,9 +1,11 @@
 # Day 1 – Computing Fundamentals and Digital Safety
 
 ## Objective
+
 Review basic computing concepts and safe digital practices.
 
 ## Topics Covered
+
 - CPU
 - RAM and storage
 - Bytes
@@ -16,16 +18,18 @@ Review basic computing concepts and safe digital practices.
 - HTTPS
 - Backups and updates
 
-## Activities
-1. Review computing fundamentals.
-2. Explore common online threats and protective measures.
-3. Work through the 15 baseline notebook questions.
+## Baseline Assessment
 
-## Quiz
-File: `baseline.ipynb`
+- Review computing fundamentals.
+- Explore common online threats and protective measures.
+- Work through the 15 baseline notebook questions.
 
-## Expected Learning Outcome
+[`baseline.ipynb`](baseline.ipynb)
+
+## Learning Outcome
+
 Explain basic computing concepts and recognize safe digital practices.
 
-## Completion Status
+## Status
+
 In Progress
