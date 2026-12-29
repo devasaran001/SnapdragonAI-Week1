@@ -1,9 +1,26 @@
 # Day 5 – Project Log
 
-## Work completed
+## Objective
+Summarize the week’s computing, safety and command-line activities.
 
-Organized the project log and Week 1 learning materials.
+## Topics Covered
+- Baseline review
+- Tool verification
+- Lab safety
+- File navigation
+- Learning reflections
 
-## What I learned
+## Activities
+1. Review the baseline notebook and daily notes.
+2. Record the results of the environment check.
+3. Describe one digital safety habit and one PowerShell command.
+4. Identify a topic to revisit and enter it in the learning log.
 
-Learned to document activities, review progress and identify areas for further practice.
+## Practical Exercise
+File: `learning-log.md`
+
+## Expected Learning Outcome
+Write a weekly log that connects each activity to an observation and a next step.
+
+## Completion Status
+In Progress
